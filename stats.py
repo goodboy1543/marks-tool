@@ -11,3 +11,7 @@ def highest(marks):
         return 0
     return max(marks)
 
+def lowest(marks):
+    if not marks:
+        return 0
+    return min(marks)
