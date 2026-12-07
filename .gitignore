@@ -8,3 +8,4 @@ __pycache__/
 # Editor and OS files
 *~
 .vscode/
+echo app.env >> .gitignore
